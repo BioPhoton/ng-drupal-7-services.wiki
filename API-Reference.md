@@ -149,7 +149,7 @@ Available Components:
   
   CommentController.$inject = ['CommentResource'];
   function CommentController(CommentResource){
-    var indexPromise = CommentResource.index();
+    var indexPromise = CommentResource.index({});
 
     indexPromise
       .then(
