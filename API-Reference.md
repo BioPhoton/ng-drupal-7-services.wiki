@@ -56,7 +56,8 @@ Available Components:
   
   CommentController.$inject = ['CommentResource', 'DrupalHelperService'];
   function CommentController(CommentResource){
-    var commentCreateData = {subject : "Text here", 
+    var commentCreateData = {nid:1,
+                             subject : "Text here", 
 		             comment_body : DrupalHelperService.structureField({'value' : "Text here"})
                             };
 
