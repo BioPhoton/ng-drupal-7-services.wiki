@@ -26,7 +26,7 @@ Available Components:
 
   /////
   
-  CommentController.$inject = ['CommentResource', 'CommentChannel'];
+  CommentController.$inject = ['CommentResource'];
   function CommentController(CommentResource){
     var retrievePromis = CommentResource.retrieve({cid:1});
 
@@ -54,7 +54,7 @@ Available Components:
 
   /////
   
-  CommentController.$inject = ['CommentResource', 'CommentChannel'];
+  CommentController.$inject = ['CommentResource', 'DrupalHelperService'];
   function CommentController(CommentResource){
     var commentCreateData = {subject : "Text here", 
 		             comment_body : DrupalHelperService.structureField({'value' : "Text here"})
@@ -86,7 +86,7 @@ Available Components:
 
   /////
   
-  CommentController.$inject = ['CommentResource', 'CommentChannel'];
+  CommentController.$inject = ['CommentResource', 'DrupalHelperService'];
   function CommentController(CommentResource){
     var commentUpdateData = {cid:1
                              subject : "Text here", 
@@ -119,7 +119,7 @@ Available Components:
 
   /////
   
-  CommentController.$inject = ['CommentResource', 'CommentChannel'];
+  CommentController.$inject = ['CommentResource'];
   function CommentController(CommentResource){
     var deletePromise = CommentResource.delete({cid:1});
 
@@ -147,7 +147,7 @@ Available Components:
 
   /////
   
-  CommentController.$inject = ['CommentResource', 'CommentChannel'];
+  CommentController.$inject = ['CommentResource'];
   function CommentController(CommentResource){
     var indexPromise = CommentResource.index();
 
@@ -175,7 +175,7 @@ Available Components:
 
   /////
   
-  CommentController.$inject = ['CommentResource', 'CommentChannel'];
+  CommentController.$inject = ['CommentResource'];
   function CommentController(CommentResource){
     var countAllPromise = CommentResource.countAll({cid:1});
 
@@ -203,7 +203,7 @@ Available Components:
 
   /////
   
-  CommentController.$inject = ['CommentResource', 'CommentChannel'];
+  CommentController.$inject = ['CommentResource'];
   function CommentController(CommentResource){
     var countNewPromise = CommentResource.countNew({cid:1});
 
